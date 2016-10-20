@@ -1,4 +1,4 @@
-# CI/CD Documentation
+# Continuous Integration / Continuous Deployment
 
 The purpose of this documentation is to demonstrate how to implement a Continuous Integration/Continuous Deployment Pipeline utilizing Jenkins, Salt, and Selenium. 
 ## Overview
