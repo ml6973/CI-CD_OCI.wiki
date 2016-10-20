@@ -1,0 +1,1 @@
+This page will detail different techniques used for creating both FreeStyle and Pipeline Jobs.
