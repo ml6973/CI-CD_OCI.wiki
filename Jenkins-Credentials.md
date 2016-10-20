@@ -1,0 +1,1 @@
+This page will detail how to set up credentials on Jenkins for a Github webhook as well as general use Jenkins Credentials.
