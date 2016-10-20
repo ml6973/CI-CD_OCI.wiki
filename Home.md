@@ -1,0 +1,36 @@
+
+# CI/CD Documentation
+
+The purpose of this documentation is to demonstrate how to implement a Continuous Integration/Continuous Deployment Pipeline utilizing Jenkins, Salt, and Selenium. 
+## Overview
+**Daily Development**
+
+![DailyDevelopment.png](https://s22.postimg.org/v8uauxs1t/Daily_Development.png)
+> This diagram explains the daily development cycle of a project.
+
+-   1.) First you pull the integration branch. This is the branch where the current working code for the development version is.
+-   2.) Create a local integration branch to make changes to.
+-   3.) After you finish making changes, push your local integration branch to the remote test/* directory. Giving the branch a name of your choosing.
+-   4.) When Jenkins detects a change in that git directory, it triggers the daily pipeline to run.
+-   5.) It runs the basic smoke tests against the code that got pushed to test/*.
+-   6.) If it passes the tests, it logs it and merges that branch with integration.
+
+**Nightly Testing and Merging**
+
+![NightlyTestAndMerge.png](https://s14.postimg.org/8bpbizhsh/Nightly_Testand_Merge.png)
+> This diagram represents the integration/deployment process at night in the off peak hours.
+> This would take place after a day of people working on the integration branch.
+
+-   1.) A nightly trigger(usually a set cron time) initiates and Jenkins pulls the current integration branch.
+-   2.) It runs the smoke Tests against it.
+-   3.) If the smoke tests pass, then it builds and deploys the code.
+-   4.5.6.) Uses the Salt tool to spin up cloud instance with the project running.
+-   7.) This is where the extensive tests and UI tests are used.
+-   6.) If all tests are passsed, it pushes the current integration back up to master as all the new code is working. Thus, becoming the next day's integration branch to be edited.
+
+**Release Deployment**
+
+![ReleaseAndDeploy.png](https://s9.postimg.org/l6j44sjb3/Release_And_Deploy.png)
+
+> This is the process of deploying a new release when the master branch is
+> at a point to do so, as determined by the developers.
