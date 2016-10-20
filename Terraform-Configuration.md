@@ -1,0 +1,1 @@
+This page will detail how to install Terraform.
