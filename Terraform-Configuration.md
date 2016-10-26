@@ -1,1 +1,1 @@
-This page will detail how to install Terraform.
+This page will detail how to install Terraform and configure scripts.
