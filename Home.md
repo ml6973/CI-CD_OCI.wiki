@@ -32,7 +32,7 @@ The purpose of this documentation is to demonstrate how to implement a Continuou
 
 **Release Deployment**
 
-![ReleaseAndDeploy.png](https://s9.postimg.org/l6j44sjb3/Release_And_Deploy.png)
+![ReleaseAndDeploy.png](http://s9.postimg.org/l6j44sjb3/Release_And_Deploy.png)
 
 > This is the process of deploying a new release when the master branch is
 > at a point to do so, as determined by the developers.
