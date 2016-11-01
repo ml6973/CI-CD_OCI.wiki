@@ -1,0 +1,1 @@
+This page contains info on how to structure your GitHub for use with the Pipeline.
