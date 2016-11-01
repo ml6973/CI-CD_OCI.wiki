@@ -1,1 +1,1 @@
-This page will detail how to go about configuring Salt scripts.
+This page will detail how to go about configuring Salt.
