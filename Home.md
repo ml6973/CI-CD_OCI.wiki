@@ -36,3 +36,9 @@ The purpose of this documentation is to demonstrate how to implement a Continuou
 
 > This is the process of deploying a new release when the master branch is
 > at a point to do so, as determined by the developers.
+> User runs "DEFAULT_PIPELINE_RELEASE" with PROJECT_NAME "ELAB" (or whatever project name is)
+> After deployment completes check the environment for errors. When happy with results update "/srv/pillar/production/haproxy.sls" settings "haproxy -> listens -> myservice -> servers -> web1 -> host" to new IP and run
+
+```
+salt 'elab-haproxy' state.highstate
+```
